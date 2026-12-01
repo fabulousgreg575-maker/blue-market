@@ -19,6 +19,11 @@ const BUILTIN = [
   { id: 10, name: "Black Leather Slip-On — Silver Horse Emblem", price: 550, colours: ["Black"] },
   { id: 11, name: "Black Pebbled-Leather Slip-On Loafer", price: 350, colours: ["Black"] },
   { id: 12, name: "Tan Suede Chukka Boot", price: 650, colours: ["Tan"] },
+  { id: 13, name: "Black Leather Lace-Up Shoe — White Sole", price: 680, colours: ["Black"] },
+  { id: 14, name: "Black Velvet Loafer — Gold Toe Cap", price: 420, colours: ["Black"] },
+  { id: 15, name: "Grey Mesh Sneaker — Black Stripes", price: 420, colours: ["Grey"] },
+  { id: 16, name: "Boston 89 Tie-Dye T-Shirt", price: 480, colours: ["Black", "Orange", "White"] },
+  { id: 17, name: "Light-Wash Studded Baggy Jeans", price: 380, colours: ["Light Wash"] },
 ];
 
 const MAX_ADDED = 50;
