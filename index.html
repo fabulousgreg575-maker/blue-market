@@ -877,6 +877,29 @@
   .review-text{margin:0;font-family:var(--serif);font-size:1.38rem;font-weight:700;line-height:1.5;color:var(--ink)}
   .review-name{margin:0;font-size:.88rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-strong)}
   .reviews-note{text-align:center;color:var(--muted-strong);margin:26px auto 0;font-size:1.06rem;font-weight:600}
+  .review-cta{text-align:center;margin:34px auto 0}
+  .review-fb-btn{
+    display:inline-flex;align-items:center;justify-content:center;
+    background:var(--accent);color:#fff;border:2px solid var(--accent);
+    padding:15px 26px;font-size:.94rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    text-decoration:none;min-height:52px;
+    transition:
+      transform var(--duration-quick) var(--ease-smooth-out),
+      background-color var(--duration-quick) var(--ease-smooth-out),
+      border-color var(--duration-quick) var(--ease-smooth-out),
+      box-shadow var(--duration-quick) var(--ease-smooth-out),
+      color var(--duration-quick) var(--ease-smooth-out);
+  }
+  .review-fb-btn:hover{background:#111110;border-color:#111110;color:#fff;box-shadow:0 10px 24px rgba(17,17,16,.28);transform:translateY(-2px)}
+  .review-fb-btn:active{transform:translateY(2px) scale(0.94);box-shadow:inset 0 3px 10px rgba(0,0,0,.35), 0 2px 6px rgba(20,18,12,.18)}
+  .review-fb-note{text-align:center;color:var(--muted-strong);margin:14px auto 0;font-size:.98rem;font-weight:600}
+  @media (prefers-reduced-motion: reduce){
+    .review-fb-btn{transition:none !important}
+    .review-fb-btn:hover,.review-fb-btn:active{transform:none}
+  }
+  @media(max-width:640px){
+    .review-fb-btn{width:100%;max-width:340px}
+  }
 
   /* ---------- Footer ---------- */
   footer{
@@ -1199,6 +1222,10 @@
           <p class="review-text">&ldquo;I have bought two pairs now. Strong, comfortable, and easy to wear.&rdquo;</p>
           <p class="review-name">Yaw M.</p>
         </article>
+      </div>
+      <div class="review-cta">
+        <a class="review-fb-btn" href="https://www.facebook.com/61584621012084/reviews" target="_blank" rel="noopener">Leave a review on Facebook</a>
+        <p class="review-fb-note">Opens our Facebook page. Tap the stars to leave your review.</p>
       </div>
     </div>
   </section>
